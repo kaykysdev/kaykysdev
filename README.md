@@ -1,76 +1,141 @@
-<div align="center">
+# Olá, eu sou o Kayky Santinelli 👋
 
-# Kayky Santinelli
+### Crio landing pages que transformam visitante em cliente no WhatsApp
 
-### Desenvolvedor Full Stack • Desenvolvimento Assistido por IA • Cibersegurança
+Sou desenvolvedor de São Roque - SP e trabalho com negócios locais em todo o Brasil.
 
-Construindo aplicações web modernas, sistemas práticos e soluções digitais.
+Meu foco é um só: **criar a página que o seu cliente abre no celular, entende seu serviço em segundos e chama você no WhatsApp para agendar.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-nyxitz4l-181717?style=for-the-badge&logo=github)](https://github.com/nyxitz4l)
+Não vendo sistema. Vendo landing page pronta para vender.
 
-</div>
-
----
-
-## 👋 Sobre mim
-
-Sou desenvolvedor com foco na construção de aplicações web e produtos digitais, unindo desenvolvimento de software, fluxos de trabalho com apoio de inteligência artificial e interesse em cibersegurança.
-
-Gosto de transformar ideias e problemas reais em soluções úteis e bem estruturadas. Utilizo IA como ferramenta de produtividade durante o desenvolvimento, enquanto aprimoro continuamente meus conhecimentos em arquitetura, qualidade de código, bancos de dados, segurança de aplicações e publicação de sistemas.
-
-- 💻 Foco: Desenvolvimento Full Stack
-- 🤖 Interesse: Desenvolvimento assistido por IA e automações
-- 🔐 Estudando: Cibersegurança, redes e desenvolvimento seguro
-- 🧩 Construindo: Sites, sistemas de gestão e aplicações multi-tenant
-- 📚 Sempre aprendendo, desenvolvendo e documentando.
-
-## 🛠️ Tecnologias e ferramentas
-
-> Esta lista reúne tecnologias e áreas com as quais trabalho, estudo ou experimento. O README de cada projeto informa a stack realmente utilizada.
-
-**Desenvolvimento**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Backend, banco de dados e infraestrutura**
-
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-**Áreas de interesse**
-
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-111111?style=flat-square&logo=shieldsdotio&logoColor=B7F33D)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-## 🧠 No que estou evoluindo
-
-- Projetar aplicações Full Stack fáceis de manter.
-- Construir fluxos seguros de autenticação e autorização.
-- Trabalhar com bancos relacionais e modelos multi-tenant.
-- Automatizar tarefas com Python.
-- Aprimorar conhecimentos em redes, Linux e cibersegurança defensiva.
-- Escrever documentação, testes e explicações técnicas melhores.
-
-## 📌 Princípios de desenvolvimento
-
-- Desenvolver para resolver problemas reais.
-- Manter código e arquitetura compreensíveis.
-- Tratar segurança como parte do desenvolvimento.
-- Documentar decisões e instruções de execução.
-- Ser transparente sobre o que está pronto, experimental ou em andamento.
+🌐 **Portfólio:** [ks-portfoliov1.vercel.app](https://ks-portfoliov1.vercel.app)
+💼 **LinkedIn:** [in/kaykysantinelli](https://www.linkedin.com/in/kaykysantinelli)
 
 ---
 
-<div align="center">
+## O que eu faço
 
-**Transformando ideias em software útil.**
+Muitos negócios têm um Instagram ótimo, mas perdem cliente porque não têm um lugar simples para a pessoa ver preço, serviço e agendar.
 
-</div>
+Eu resolvo isso com uma landing page feita para celular:
+
+- **Botão de WhatsApp em tudo** — cada serviço já abre a conversa com a mensagem pronta
+- **Preços e serviços claros** — o cliente decide sem precisar perguntar o básico
+- **Prova que gera confiança** — fotos, depoimentos, antes e depois e avaliações
+- **Informação que fecha a venda** — horários, endereço com mapa, formas de pagamento e Instagram
+- **Rápida e leve** — abre bem no 4G, sem travar no celular do cliente
+
+### Para quem é
+
+- Barbearias
+- Salões de beleza e estética
+- Clínicas odontológicas e clínicas em geral
+- Outros negócios locais que atendem por agendamento
+
+---
+
+## Portfólio — 3 demos para você ver funcionando
+
+Criei 3 modelos completos, um para cada tipo de cliente que eu atendo. Todos são mobile-first e usam dados fictícios, que são trocados pelos dados reais do seu negócio na entrega.
+
+### 1. Barbearia — Dom Corte
+
+Landing page para barbearia com agendamento por serviço no WhatsApp.
+
+- Serviços com preço fixo: Corte R$ 35, Degradê R$ 40, Barba R$ 25 e Corte + Barba R$ 55
+- Status de aberto ou fechado em tempo real e dia atual destacado nos horários
+- Galeria de cortes, depoimentos, endereço e botão Como Chegar
+- Botão flutuante de WhatsApp sempre visível
+
+> Veja no portfólio: [ks-portfoliov1.vercel.app](https://ks-portfoliov1.vercel.app)
+
+### 2. Estética e beleza — Espaço Bella
+
+Landing page para salão e estética pensada para mostrar resultado.
+
+- Serviços com preço: Design de sobrancelhas R$ 45, Limpeza de pele R$ 120, Manicure e pedicure R$ 70, Maquiagem R$ 150 e Combo Dia de Beleza R$ 199
+- Antes e depois com slider interativo e galeria de resultados
+- Formulário de agendamento que já monta a mensagem no WhatsApp com serviço, dia e horário
+- Depoimentos, FAQ e horários com o dia de hoje destacado
+
+> Veja no portfólio: [ks-portfoliov1.vercel.app](https://ks-portfoliov1.vercel.app)
+
+### 3. Clínica — Sorriso Prime
+
+Landing page para clínica odontológica focada em agendar avaliação.
+
+- Serviços: Avaliação, Limpeza, Clareamento e Implante
+- Seletor de serviço que atualiza o botão de agendamento com a mensagem pronta
+- Equipe, depoimentos, horários, endereço e formas de pagamento
+- Botão flutuante de agendamento no WhatsApp
+
+> Veja no portfólio: [ks-portfoliov1.vercel.app](https://ks-portfoliov1.vercel.app)
+
+---
+
+## O que está incluído na sua landing page
+
+- Página única otimizada para celular, tablet e computador
+- Botão de WhatsApp por serviço com mensagem pré-preenchida
+- Seção de serviços com preços
+- Galeria de fotos do seu negócio
+- Depoimentos de clientes
+- Horários de funcionamento, endereço e link para o Google Maps
+- Link para o seu Instagram
+- Publicação online e link pronto para colocar na bio
+
+Não está incluído: sistema de agendamento com login, painel financeiro ou banco de dados. O agendamento é feito direto no seu WhatsApp, que é como a maioria dos clientes prefere.
+
+---
+
+## Tecnologias que eu uso
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+Foco em página leve, rápida e fácil de manter. Sem complicação para o dono do negócio.
+
+---
+
+## Oferta de lançamento
+
+|  | Valor |
+| --- | ---: |
+| Primeiros 3 clientes | R$ 697 |
+| Preço normal depois | R$ 997 |
+| Prazo de entrega | 3 dias |
+| Para começar | 50% de entrada |
+
+Vagas de lançamento limitadas aos 3 primeiros clientes. Depois disso, vale o preço normal.
+
+### Como funciona
+
+1. **Conversa rápida no WhatsApp** — você me conta sobre o negócio e me manda logo, fotos, serviços e preços.
+2. **Eu monto a página em até 3 dias** — você recebe o link para revisar no celular.
+3. **Ajuste e publicação** — com sua aprovação, a página vai ao ar pronta para colocar na bio do Instagram e divulgar.
+
+---
+
+## Vamos conversar?
+
+Se você tem uma barbearia, salão, clínica ou negócio local e quer receber mais agendamentos pelo WhatsApp, me chama:
+
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511933305392)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kaykysdev)
+[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ks-portfoliov1.vercel.app)
+
+- **WhatsApp:** [Chamar no WhatsApp](https://wa.me/5511933305392)
+- **Instagram:** [@kaykysdev](https://instagram.com/kaykysdev)
+- **Portfólio:** [ks-portfoliov1.vercel.app](https://ks-portfoliov1.vercel.app)
+- **GitHub:** [github.com/kaykysdev](https://github.com/kaykysdev)
+
+---
+
+<p align="center">
+  Feito por Kayky Santinelli — São Roque, SP • Atendimento para todo o Brasil
+</p>
