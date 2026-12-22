@@ -34,9 +34,9 @@ Eu resolvo isso com uma landing page feita para celular:
 
 ---
 
-## Portfólio — 3 demos para você ver funcionando
+## Portfólio — 4 demos para você ver funcionando
 
-Criei 3 modelos completos, um para cada tipo de cliente que eu atendo. Todos são mobile-first e usam dados fictícios, que são trocados pelos dados reais do seu negócio na entrega.
+Criei 4 modelos completos, um para cada tipo de cliente que eu atendo, incluindo um em inglês para barbearias no Reino Unido. Todos são mobile-first e usam dados fictícios, que são trocados pelos dados reais do seu negócio na entrega.
 
 ### 1. Barbearia — Dom Corte
 
@@ -70,6 +70,17 @@ Landing page para clínica odontológica focada em agendar avaliação.
 - Botão flutuante de agendamento no WhatsApp
 
 > Veja no portfólio: [ks-portfoliov1.vercel.app](https://ks-portfoliov1.vercel.app)
+
+### 4. Barbershop (UK) — Kings & Co., Manchester 🇬🇧
+
+Premium barbershop demo in English for the UK market, with prices in £ and online booking.
+
+- Skin fade £22, Cut & Beard £32, Classic Scissor Cut £24, Beard Sculpt £15
+- Interactive booking: service → barber → day → time
+- Gallery, barbers, Google reviews and opening hours
+- Launch offer for UK barbershops: £497 + £49/month hosting & maintenance
+
+> Live demo: [kaykysdev.github.io/demo-barbershop-uk](https://kaykysdev.github.io/demo-barbershop-uk/)
 
 ---
 
